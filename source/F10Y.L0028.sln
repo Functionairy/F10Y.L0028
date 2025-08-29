@@ -5,7 +5,14 @@ VisualStudioVersion = 17.2.32630.192
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "F10Y.L0028", "F10Y.L0028\F10Y.L0028.csproj", "{2A167684-18F0-47CC-9398-4DF6AD1A0A4E}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "_Dependencies", "_Dependencies", "{593980EF-A64D-423E-B303-7BF6C90D0F55}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "F10Y.NG0005", "..\..\F10Y.NG0005\source\F10Y.NG0005\F10Y.NG0005.csproj", "{0E198690-2EDC-4280-955A-D4EAED539D1B}"
+EndProject
 Global
+	GlobalSection(NestedProjects) = preSolution
+		{0E198690-2EDC-4280-955A-D4EAED539D1B} = {593980EF-A64D-423E-B303-7BF6C90D0F55}
+	EndGlobalSection
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
 		Release|Any CPU = Release|Any CPU
@@ -15,6 +22,10 @@ Global
 		{2A167684-18F0-47CC-9398-4DF6AD1A0A4E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{2A167684-18F0-47CC-9398-4DF6AD1A0A4E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{2A167684-18F0-47CC-9398-4DF6AD1A0A4E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0E198690-2EDC-4280-955A-D4EAED539D1B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E198690-2EDC-4280-955A-D4EAED539D1B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E198690-2EDC-4280-955A-D4EAED539D1B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E198690-2EDC-4280-955A-D4EAED539D1B}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
